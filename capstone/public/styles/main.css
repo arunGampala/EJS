@@ -1,0 +1,71 @@
+body{
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    margin-top: 0%;
+}
+#total{
+    background-color: #E6D8C3;
+    padding:30px;
+    padding-top: 0px;
+    margin-top: 0px;
+}
+#total{
+    width: 70vw;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+}
+#flex{
+    display: flex;
+    flex-direction: column;
+}
+button{
+    font-size: 2rem;
+    padding: 5px;
+    border-radius: 15%;
+    margin: 20px;
+}
+#hero{
+    background-image: url("/images/baila.jpg");
+    height: 80vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: rgba(255, 0, 200, 0.9); /* overlay color */
+  background-blend-mode: multiply; 
+  border-radius: 20%;
+}
+.heading{
+    margin:10px;
+    font-size: 2rem;
+    text-align: center;
+    color: gray;
+}
+#flex > h1{
+    display: inline;
+}
+
+@media (max-width:1200px) {
+    .nav{
+    flex-direction: column;
+}
+button{
+    display: inline-block;
+}
+#hero{
+    width:70vw;
+}
+#navbar,#hero{
+    display: inline-block;
+}
+
+#total{
+    width: 100vw;
+}
+#flex{
+    justify-content: center;
+    text-align: center;
+}
+
+}

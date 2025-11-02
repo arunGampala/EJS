@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <section id="total">
+
+    <section id="navbar">
+        <div class="container nav flex">
+            <button >
+                Salsa
+            </button>
+            <button>
+                Bachata
+            </button>
+            <button>
+                Merengue
+            </button>
+            <button>
+                Cumbia
+            </button>
+            <button>
+                Pachanga
+            </button>
+            <button>
+                Rumba
+            </button>
+        </div>
+    </section>
+    <section id="hero">
+        <div class="container hero">
+            <h1 class="heading">Baila Inolvidable</h1>
+        </div>
+    </section>
+    <section id="container features">
+        <div id="flex">
+            <h1 onclick="window.location.href='/salsa'">
+                Basic
+            </h1>
+            <h1 onclick="window.location.href='/salsa'">
+                Left Turn
+            </h1>
+            <h1 onclick="window.location.href='/salsa'">
+               Right Turn 
+            </h1>
+            <h1 onclick="window.location.href='/salsa'">
+                Suzy-q
+            </h1>
+            <h1 onclick="window.location.href='/salsa'">
+                Cross body Lead
+            </h1>
+            <h1 onclick="window.location.href='/salsa'">
+                Core Beat
+            </h1>
+            <% if(locals.post)
+            { %>
+                <h1><a href="/createdone"><%= name %></a></h1>
+            <%}
+            else{
+
+            } %>
+            <h1 onclick="window.location.href='/newpost'">
+                New post
+            </h1>
+        </div>
+    </section id="container footer">
+    </section>
+</body>
+</html>
